@@ -1,0 +1,13 @@
+project_id = "ilvrmeydqbhpodtuyfjk"
+
+[functions.analyze-disease]
+verify_jwt = false
+
+[functions.recommend-fertilizer]
+verify_jwt = false
+
+[functions.get-market-prices]
+verify_jwt = false
+
+[functions.voice-suggestion]
+verify_jwt = false
